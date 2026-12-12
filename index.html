@@ -196,8 +196,8 @@ const REPLIES = {
   "thank you": "You're welcome, {name}.",
   "good morning": "Good morning, {name}.",
   "who are you": "I am Mars Jarvis, your personal assistant."
- "go fuck yourself": "Fuck you too stupid Asshole"
- "goodnight": "Goodnight My dearest Master"
+ "go fuck yourself": "Fuck you too stupid Asshole",
+ "goodnight": "Goodnight My dearest Master",
 };
 async function handle(text) {
   if (pending) { const p=pending; pending=null; if(/^cancel/i.test(text)) return "Cancelled."; return handle(p+" "+text); }
